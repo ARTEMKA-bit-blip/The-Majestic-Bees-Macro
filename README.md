@@ -39,9 +39,9 @@
 
 ## Video Review
 
-> **Coming soon.** A full walkthrough and overview of AURORA Majestic 2.0 will be published on YouTube.
+> **HERE.** A full walkthrough and overview of AURORA Majestic 2.0 will be published on YouTube.
 >
-> **[YouTube — video review (coming soon)](https://www.youtube.com/)**
+> **[YouTube — video review (Here)](https://www.youtube.com/watch?v=9xGmmwJEcL8)**
 >
 > Once the review is published, replace `https://www.youtube.com/` above with the direct URL of the video.
 
@@ -190,9 +190,9 @@ Open **Diagnostics** and check the detected input backend, current hive, meters 
 
 ## Видеообзор на YouTube
 
-> **Скоро появится.** Здесь будет подробный видеообзор AURORA Majestic 2.0: интерфейс, настройки и демонстрация работы.
+> **ТУТ.** Здесь будет подробный видеообзор AURORA Majestic 2.0: интерфейс, настройки и демонстрация работы.
 >
-> **[YouTube — видеообзор (скоро)](https://www.youtube.com/)**
+> **[YouTube — видеообзор (ТУТ)](https://www.youtube.com/watch?v=9xGmmwJEcL8)**
 >
 > После публикации замените `https://www.youtube.com/` выше на прямую ссылку на Ваш ролик.
 
