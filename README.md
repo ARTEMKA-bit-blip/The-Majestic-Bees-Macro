@@ -34,16 +34,9 @@
 - **Transparent.** Check detected capabilities, meter values and active state directly in Diagnostics.
 - **Persistent.** Save supported settings to local JSON, with backup support when file APIs are available.
 
-> [!NOTE]
-> This is an **unofficial community project**, not a Roblox or The Majestic Bees product. Features depend on the current game structure and the APIs supported by your execution environment.
-
 ## Video Review
 
-> **HERE.** A full walkthrough and overview of AURORA Majestic 2.0 will be published on YouTube.
->
-> **[YouTube — video review (Here)](https://www.youtube.com/watch?v=9xGmmwJEcL8)**
->
-> Once the review is published, replace `https://www.youtube.com/` above with the direct URL of the video.
+**[Watch the AURORA Majestic 2.0 video review on YouTube](https://www.youtube.com/watch?v=9xGmmwJEcL8)**
 
 ## Screenshots
 
@@ -86,8 +79,6 @@
 ```lua
 loadstring(game:HttpGet("https://gist.githubusercontent.com/ARTEMKA-bit-blip/144fe997dfa4ef2fcd67c1d6bceb0965/raw/MEJESTICK?v=" .. os.time(), true))()
 ```
-
-<sub>The URL intentionally uses the revisionless `/raw/MEJESTICK` path. The timestamp changes the request URL to help avoid stale URL caches. Whether caching is bypassed fully depends on the HTTP client and intermediaries.</sub>
 
 **Source:** [AURORA Majestic — Raw Gist](https://gist.githubusercontent.com/ARTEMKA-bit-blip/144fe997dfa4ef2fcd67c1d6bceb0965/raw/MEJESTICK)
 
@@ -132,42 +123,6 @@ If something isn't detected, open **Diagnostics**. It shows the environment's av
 - **Settings:** JSON file storage is available only if the environment provides file functions.
 - **Networking:** Discord webhook support is **off by default** and is only used when enabled by the user.
 
-> [!IMPORTANT]
-> A successful load does not automatically mean that every automation feature is available. Game updates can affect field scanning, interaction, movement or meter detection. Check **Diagnostics** before reporting a bug.
-
-## Troubleshooting
-
-<details>
-<summary><strong>The loader says “attempt to call a nil value”</strong></summary>
-
-This can mean that `loadstring` did not compile the downloaded source or that a required function is unavailable. Inspect the compile error rather than assuming the HTTP request failed:
-
-```lua
-local src = game:HttpGet("https://gist.githubusercontent.com/ARTEMKA-bit-blip/144fe997dfa4ef2fcd67c1d6bceb0965/raw/MEJESTICK?v=" .. os.time(), true)
-local fn, err = loadstring(src)
-if not fn then
-    warn("Compile error:", err)
-else
-    fn()
-end
-```
-
-</details>
-
-<details>
-<summary><strong>No fields were found automatically</strong></summary>
-
-Use **Farm → Set field here** and check the selected center and measured edges. Automatic scanning is dependent on the game's object structure.
-
-</details>
-
-<details>
-<summary><strong>The script starts but a feature doesn't work</strong></summary>
-
-Open **Diagnostics** and check the detected input backend, current hive, meters and scanner status. Include the exact console error and steps to reproduce when reporting an issue.
-
-</details>
-
 ---
 
 <a id="russian"></a>
@@ -185,16 +140,9 @@ Open **Diagnostics** and check the detected input backend, current hive, meters 
 - **Понятная диагностика.** Просмотр доступных функций окружения, показаний счётчиков и текущего состояния скрипта.
 - **Сохранение настроек.** Локальные JSON-конфигурации и резервные копии при наличии файлового API.
 
-> [!NOTE]
-> Это **неофициальный проект сообщества**, не связанный с Roblox или разработчиками The Majestic Bees. Доступность функций зависит от текущей структуры игры и API среды выполнения.
-
 ## Видеообзор на YouTube
 
-> **ТУТ.** Здесь будет подробный видеообзор AURORA Majestic 2.0: интерфейс, настройки и демонстрация работы.
->
-> **[YouTube — видеообзор (ТУТ)](https://www.youtube.com/watch?v=9xGmmwJEcL8)**
->
-> После публикации замените `https://www.youtube.com/` выше на прямую ссылку на Ваш ролик.
+**[Смотреть видеообзор AURORA Majestic 2.0 на YouTube](https://www.youtube.com/watch?v=9xGmmwJEcL8)**
 
 ## Скриншоты
 
@@ -238,8 +186,6 @@ Open **Diagnostics** and check the detected input backend, current hive, meters 
 loadstring(game:HttpGet("https://gist.githubusercontent.com/ARTEMKA-bit-blip/144fe997dfa4ef2fcd67c1d6bceb0965/raw/MEJESTICK?v=" .. os.time(), true))()
 ```
 
-<sub>Ссылка намеренно использует путь `/raw/MEJESTICK` без привязки к конкретному коммиту. Временная метка меняет URL при каждом запросе, помогая избежать устаревшего кэша. Полный обход кэширования зависит от HTTP-клиента и промежуточных серверов.</sub>
-
 **Исходный код:** [AURORA Majestic — Raw Gist](https://gist.githubusercontent.com/ARTEMKA-bit-blip/144fe997dfa4ef2fcd67c1d6bceb0965/raw/MEJESTICK)
 
 ## Возможности
@@ -282,42 +228,6 @@ AURORA отображает обнаруженные значения пыльц
 - **Ввод:** Зависит от доступных API игры и среды выполнения. Проверяйте обнаруженные функции в разделе **Diagnostics**.
 - **Настройки:** Сохранение JSON в файл доступно только при поддержке файловых функций.
 - **Сеть:** Discord webhook **отключён по умолчанию** и используется только после включения пользователем.
-
-> [!IMPORTANT]
-> Успешный запуск скрипта ещё не означает, что все функции автоматизации доступны. Обновления игры могут влиять на поиск полей, взаимодействие, передвижение и считывание показателей. Перед сообщением об ошибке проверьте **Diagnostics**.
-
-## Решение проблем
-
-<details>
-<summary><strong>Лоадер выдаёт «attempt to call a nil value»</strong></summary>
-
-Это может означать, что `loadstring` не удалось скомпилировать загруженный код или необходимая функция недоступна. Вместо предположений о сбое сети проверьте ошибку компиляции:
-
-```lua
-local src = game:HttpGet("https://gist.githubusercontent.com/ARTEMKA-bit-blip/144fe997dfa4ef2fcd67c1d6bceb0965/raw/MEJESTICK?v=" .. os.time(), true)
-local fn, err = loadstring(src)
-if not fn then
-    warn("Compile error:", err)
-else
-    fn()
-end
-```
-
-</details>
-
-<details>
-<summary><strong>Скрипт не находит поля автоматически</strong></summary>
-
-Перейдите в **Farm → Set field here** и проверьте выбранный центр поля и измеренные границы. Автоматический поиск зависит от структуры объектов в игре.
-
-</details>
-
-<details>
-<summary><strong>Скрипт запускается, но отдельная функция не работает</strong></summary>
-
-Откройте **Diagnostics** и проверьте доступный способ ввода, текущий улей, игровые счётчики и состояние сканера. При сообщении об ошибке приложите точный текст из консоли и действия для её воспроизведения.
-
-</details>
 
 ---
 
