@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/36154674/README.md)
 <div align="center">
 
 # AURORA · MAJESTIC
@@ -10,7 +11,99 @@
 <p>
   <img src="https://img.shields.io/badge/Version-2.0.0-FFAC26?style=for-the-badge&labelColor=10131B" alt="Version 2.0.0" />
   <img src="https://img.shields.io/badge/Language-Luau-FFAC26?style=for-the-badge&labelColor=10131B" alt="Luau" />
-  <img src="https://img.shields.io/badge/Roblox-The%20Majestic%20Bees-FFAC26?style=for-the-badge&labelColor=10131B" alt="The Majestic Bees" />
+  <img src="https://img.shie# AURORA — The Majestic Bees
+
+Клиентская панель для игры **The Majestic Bees** в Roblox.
+
+[Русский](#русский) · [English](#english)
+
+## Скриншоты
+
+<div align="center">
+
+**Главная панель**
+
+<img src="assets/readme/dashboard.png" width="92%" alt="Главная панель AURORA: состояние фермы, рюкзак и статистика сессии" />
+
+**Сбор разовых предметов**
+
+<img src="assets/readme/toys.png" width="92%" alt="Раздел Toys: сканирование карты и сбор предметов" />
+
+<table>
+<tr>
+<td align="center"><img src="assets/readme/status-idle.png" alt="Компактная панель AURORA в состоянии Idle" /></td>
+<td align="center"><img src="assets/readme/status-farming.png" alt="Компактная панель AURORA во время фарма" /></td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## Русский
+
+### О проекте
+
+**AURORA** — макрос с графической панелью для **The Majestic Bees**, игры в Roblox. В панели можно запустить или остановить фарм, настроить поле и оборудование, собрать разовые предметы и посмотреть статистику сессии.
+
+В папке проекта находятся README и скриншоты. Исходник загрузчика хранится отдельно — в публичном GitHub Gist.
+
+### Где взять load string
+
+Открой [AURORA Majestic — Raw Gist](https://gist.githubusercontent.com/ARTEMKA-bit-blip/144fe997dfa4ef2fcd67c1d6bceb0965/raw/MEJESTICK) и скопируй актуальную строку:
+
+~~~lua
+loadstring(game:HttpGet("https://gist.githubusercontent.com/ARTEMKA-bit-blip/144fe997dfa4ef2fcd67c1d6bceb0965/raw/MEJESTICK?v=" .. os.time(), true))()
+~~~
+
+Запусти **The Majestic Bees** и вставь строку в совместимую среду Luau с поддержкой `loadstring` и `game:HttpGet`. Загрузчик получает код из Gist при запуске, поэтому исходник может обновляться отдельно от README.
+
+### Разделы панели
+
+- **Dashboard** — состояние сессии, заполнение рюкзака и показатели.
+- **Farm setup** — настройки поля и фарма.
+- **Equipment** — настройки оборудования.
+- **Toys** — сканирование карты и сбор разовых предметов.
+- **Analytics** — статистика.
+- **Preferences** — настройки панели и поведения.
+
+**Right Shift** — показать или скрыть окно. **F6** — запустить или остановить фарм.
+
+Неофициальный проект сообщества; не связан с Roblox или авторами игры.
+
+---
+
+## English
+
+### About
+
+**AURORA** is a graphical macro for **The Majestic Bees**, a Roblox game. The panel lets players start or stop farming, configure a field and equipment, collect one-time pickups, and view session stats.
+
+This folder contains the README and screenshots. The loader source is hosted separately in a public GitHub Gist.
+
+### Get the load string
+
+Open [AURORA Majestic — Raw Gist](https://gist.githubusercontent.com/ARTEMKA-bit-blip/144fe997dfa4ef2fcd67c1d6bceb0965/raw/MEJESTICK) and copy the current loader:
+
+~~~lua
+loadstring(game:HttpGet("https://gist.githubusercontent.com/ARTEMKA-bit-blip/144fe997dfa4ef2fcd67c1d6bceb0965/raw/MEJESTICK?v=" .. os.time(), true))()
+~~~
+
+Open **The Majestic Bees** and paste the line into a compatible Luau environment that supports `loadstring` and `game:HttpGet`. The loader fetches its code from the Gist when run, so that source can be updated independently of this README.
+
+### Panel sections
+
+- **Dashboard** — session state, backpack progress, and stats.
+- **Farm setup** — field and farming settings.
+- **Equipment** — equipment settings.
+- **Toys** — map scan and one-time pickups.
+- **Analytics** — statistics.
+- **Preferences** — interface and behavior settings.
+
+**Right Shift** toggles the window. **F6** starts or stops farming.
+
+This is an unofficial community project and is not affiliated with Roblox or the game creators.
+lds.io/badge/Roblox-The%20Majestic%20Bees-FFAC26?style=for-the-badge&labelColor=10131B" alt="The Majestic Bees" />
 </p>
 
 ### [English](#english) · [Русский](#russian)
