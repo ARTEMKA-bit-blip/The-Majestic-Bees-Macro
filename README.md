@@ -1,4 +1,4 @@
-[README(3).md](https://github.com/user-attachments/files/36155347/README.3.md)
+
 # AURORA Majestic
 
 **The Majestic Bees Macro | v2.0.0**
